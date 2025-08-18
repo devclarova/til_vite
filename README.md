@@ -24,3 +24,7 @@ git init
 git add .
 git commit -m "[docs] vite 프로젝트 생성"
 ```
+
+```bash
+git remote add origin https://github.com/devclarova/til_vite.git
+```
